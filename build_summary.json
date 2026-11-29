@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-11-29T06:02:50Z",
+  "generated_utc": "2026-11-29T08:04:20Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -997,8 +997,8 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 562,
-      "fixtures": 9,
+      "results": 563,
+      "fixtures": 8,
       "errors": [],
       "latest": "2026-11-29"
     },
@@ -1011,10 +1011,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 360,
-      "fixtures": 37,
+      "results": 364,
+      "fixtures": 33,
       "errors": [],
-      "latest": "2026-11-28"
+      "latest": "2026-11-29"
     },
     {
       "league": "A-Leagues",
