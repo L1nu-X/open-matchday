@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-11-28T06:42:54Z",
+  "generated_utc": "2026-11-29T06:02:50Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -10,11 +10,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 111,
-      "results": 111,
-      "fixtures": 269,
+      "corners": 114,
+      "results": 114,
+      "fixtures": 266,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "La Liga",
@@ -24,11 +24,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 130,
-      "results": 130,
-      "fixtures": 250,
+      "corners": 134,
+      "results": 134,
+      "fixtures": 246,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Bundesliga",
@@ -38,11 +38,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 91,
-      "results": 91,
-      "fixtures": 215,
+      "corners": 96,
+      "results": 96,
+      "fixtures": 210,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Serie A",
@@ -52,11 +52,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 121,
-      "results": 121,
-      "fixtures": 259,
+      "corners": 124,
+      "results": 124,
+      "fixtures": 256,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Ligue 1",
@@ -66,11 +66,11 @@
       "dropped_reversed_dupes": 1,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 100,
-      "results": 100,
-      "fixtures": 206,
+      "corners": 105,
+      "results": 105,
+      "fixtures": 201,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "UEFA Champions League",
@@ -221,10 +221,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 51,
-      "fixtures": 19,
+      "results": 70,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Scottish League Cup",
@@ -277,10 +277,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 205,
-      "fixtures": 347,
+      "results": 215,
+      "fixtures": 337,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "EFL League One",
@@ -291,10 +291,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 180,
-      "fixtures": 372,
+      "results": 191,
+      "fixtures": 361,
       "errors": [],
-      "latest": "2026-11-26"
+      "latest": "2026-11-28"
     },
     {
       "league": "EFL League Two",
@@ -305,10 +305,10 @@
       "dropped_stale_postponed": 2,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 188,
-      "fixtures": 364,
+      "results": 200,
+      "fixtures": 352,
       "errors": [],
-      "latest": "2026-11-24"
+      "latest": "2026-11-28"
     },
     {
       "league": "National League",
@@ -319,10 +319,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 225,
-      "fixtures": 327,
+      "results": 235,
+      "fixtures": 317,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "National League North",
@@ -336,7 +336,7 @@
       "results": 116,
       "fixtures": 114,
       "errors": [],
-      "latest": "2026-11-24"
+      "latest": "2026-11-28"
     },
     {
       "league": "National League South",
@@ -347,10 +347,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 112,
-      "fixtures": 114,
+      "results": 109,
+      "fixtures": 113,
       "errors": [],
-      "latest": "2026-11-24"
+      "latest": "2026-11-28"
     },
     {
       "league": "Northern Premier League",
@@ -361,10 +361,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 109,
-      "fixtures": 115,
+      "results": 113,
+      "fixtures": 116,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Scottish Premiership",
@@ -375,10 +375,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 82,
-      "fixtures": 115,
+      "results": 87,
+      "fixtures": 110,
       "errors": [],
-      "latest": "2026-11-24"
+      "latest": "2026-11-28"
     },
     {
       "league": "Scottish Championship",
@@ -431,10 +431,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 110,
-      "fixtures": 196,
+      "results": 114,
+      "fixtures": 192,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "3. Liga",
@@ -445,10 +445,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 141,
-      "fixtures": 239,
+      "results": 147,
+      "fixtures": 233,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Primeira Liga",
@@ -468,11 +468,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 118,
-      "results": 118,
-      "fixtures": 188,
+      "corners": 121,
+      "results": 121,
+      "fixtures": 185,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Belgian Pro League",
@@ -482,11 +482,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 109,
-      "results": 109,
-      "fixtures": 197,
+      "corners": 113,
+      "results": 113,
+      "fixtures": 193,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Süper Lig",
@@ -496,11 +496,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 110,
-      "results": 110,
-      "fixtures": 196,
+      "corners": 112,
+      "results": 112,
+      "fixtures": 194,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Super League Greece",
@@ -510,11 +510,11 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
-      "corners": 76,
-      "results": 76,
-      "fixtures": 106,
+      "corners": 79,
+      "results": 79,
+      "fixtures": 103,
       "errors": [],
-      "latest": "2026-11-23"
+      "latest": "2026-11-28"
     },
     {
       "league": "Swiss Super League",
@@ -525,10 +525,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 84,
-      "fixtures": 48,
+      "results": 87,
+      "fixtures": 45,
       "errors": [],
-      "latest": "2026-11-22"
+      "latest": "2026-11-28"
     },
     {
       "league": "Austrian Bundesliga",
@@ -539,10 +539,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 79,
-      "fixtures": 53,
+      "results": 81,
+      "fixtures": 51,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Danish Superliga",
@@ -567,10 +567,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 106,
-      "fixtures": 9,
+      "results": 107,
+      "fixtures": 8,
       "errors": [],
-      "latest": "2026-11-23"
+      "latest": "2026-11-28"
     },
     {
       "league": "Eliteserien",
@@ -581,10 +581,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 108,
-      "fixtures": 24,
+      "results": 104,
+      "fixtures": 22,
       "errors": [],
-      "latest": "2026-11-22"
+      "latest": "2026-11-28"
     },
     {
       "league": "Liga I",
@@ -595,10 +595,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 103,
-      "fixtures": 110,
+      "results": 104,
+      "fixtures": 107,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Russian Premier Liga",
@@ -609,10 +609,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 103,
-      "fixtures": 109,
+      "results": 106,
+      "fixtures": 106,
       "errors": [],
-      "latest": "2026-11-22"
+      "latest": "2026-11-28"
     },
     {
       "league": "League of Ireland First Division",
@@ -637,10 +637,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 62,
-      "fixtures": 1,
+      "results": 63,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-11-21"
+      "latest": "2026-11-28"
     },
     {
       "league": "Ekstraklasa",
@@ -651,10 +651,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 117,
+      "results": 106,
+      "fixtures": 114,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "I Liga",
@@ -666,9 +666,9 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 105,
-      "fixtures": 115,
+      "fixtures": 111,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "II Liga",
@@ -679,10 +679,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 116,
+      "results": 103,
+      "fixtures": 112,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Pro League U21",
@@ -707,10 +707,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 110,
-      "fixtures": 98,
+      "results": 111,
+      "fixtures": 96,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Cymru North",
@@ -721,10 +721,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 110,
-      "fixtures": 112,
+      "results": 106,
+      "fixtures": 115,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Cymru South",
@@ -735,10 +735,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 110,
-      "fixtures": 109,
+      "results": 107,
+      "fixtures": 106,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "HNL",
@@ -749,10 +749,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 70,
-      "fixtures": 110,
+      "results": 72,
+      "fixtures": 108,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Chance Liga",
@@ -763,10 +763,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 112,
+      "results": 106,
+      "fixtures": 109,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Ukrainian Premier League",
@@ -777,10 +777,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 99,
-      "fixtures": 113,
+      "results": 101,
+      "fixtures": 111,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Cyprus League",
@@ -791,10 +791,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 73,
-      "fixtures": 109,
+      "results": 75,
+      "fixtures": 107,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Nike Liga",
@@ -805,10 +805,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 90,
-      "fixtures": 42,
+      "results": 94,
+      "fixtures": 38,
       "errors": [],
-      "latest": "2026-11-22"
+      "latest": "2026-11-28"
     },
     {
       "league": "Prva Liga",
@@ -819,10 +819,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 80,
-      "fixtures": 100,
+      "results": 82,
+      "fixtures": 98,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Veikkausliiga",
@@ -861,10 +861,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 163,
-      "fixtures": 288,
+      "results": 168,
+      "fixtures": 283,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Serie B",
@@ -875,10 +875,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 130,
-      "fixtures": 250,
+      "results": 135,
+      "fixtures": 245,
       "errors": [],
-      "latest": "2026-11-25"
+      "latest": "2026-11-28"
     },
     {
       "league": "Ligue 2",
@@ -913,10 +913,10 @@
       "dropped_stale_postponed": 3,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 363,
-      "fixtures": 17,
+      "results": 364,
+      "fixtures": 16,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-29"
     },
     {
       "league": "Série B",
@@ -927,10 +927,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 383,
-      "fixtures": 1,
+      "results": 384,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Liga Profesional",
@@ -941,10 +941,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 497,
-      "fixtures": 4,
+      "results": 499,
+      "fixtures": 2,
       "errors": [],
-      "latest": "2026-11-26"
+      "latest": "2026-11-29"
     },
     {
       "league": "Primera Nacional",
@@ -955,8 +955,8 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 661,
-      "fixtures": 3,
+      "results": 662,
+      "fixtures": 2,
       "errors": [],
       "latest": "2026-11-28"
     },
@@ -969,10 +969,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 157,
-      "fixtures": 4,
+      "results": 159,
+      "fixtures": 2,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-29"
     },
     {
       "league": "Liga de Expansión MX",
@@ -983,10 +983,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 133,
-      "fixtures": 1,
+      "results": 134,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-11-22"
+      "latest": "2026-11-29"
     },
     {
       "league": "Major League Soccer",
@@ -997,10 +997,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 557,
-      "fixtures": 14,
+      "results": 562,
+      "fixtures": 9,
       "errors": [],
-      "latest": "2026-11-28"
+      "latest": "2026-11-29"
     },
     {
       "league": "J1 League",
@@ -1011,10 +1011,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 355,
-      "fixtures": 42,
+      "results": 360,
+      "fixtures": 37,
       "errors": [],
-      "latest": "2026-11-25"
+      "latest": "2026-11-28"
     },
     {
       "league": "A-Leagues",
@@ -1025,10 +1025,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 29,
-      "fixtures": 127,
+      "results": 30,
+      "fixtures": 126,
       "errors": [],
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "league": "Chinese Super League",

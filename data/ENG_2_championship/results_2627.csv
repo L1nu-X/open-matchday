@@ -204,3 +204,13 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 17,2026-11-25,19:45,Watford,Blackburn Rovers,0,1,A,0,0,D,12,17,3,5,14,12,5,4,,,,,3,3,1,0,,fixturedl
 17,2026-11-25,20:00,Stoke City,Millwall,2,1,H,2,0,H,20,14,6,4,7,12,2,5,,,,,1,4,0,0,,fixturedl
 18,2026-11-27,21:00,Southampton,Middlesbrough,2,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,13:30,Blackburn Rovers,Charlton Athletic,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,13:30,Lincoln City,Wolverhampton Wanderers,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,13:30,Preston North End,Norwich City,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,Birmingham City,Bolton Wanderers,2,4,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,Derby County,Watford,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,Millwall,Burnley,0,1,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,Queens Park Rangers,Sheffield United,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,West Bromwich Albion,Bristol City,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,West Ham United,Stoke City,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+18,2026-11-28,16:00,Wrexham,Portsmouth,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl

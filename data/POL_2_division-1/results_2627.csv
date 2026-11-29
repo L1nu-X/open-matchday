@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-08-16,,LKS Lodz,Termalica B-B.,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-16,,Skierniewice,Legnica,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-16,,Stal Mielec,Polonia Bytom,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-17,,Arka Gdynia,Puszcza,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-21,,Chrobry Glogow,Warta Poznan,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-21,,Lechia Gdansk,Pogon Siedlce,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-22,,Podbeskidzie,Odra Opole,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +100,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-11-23,,Podbeskidzie,Termalica B-B.,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-27,,Chrobry Glogow,Skierniewice,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-27,,Warta Poznan,Pogon Siedlce,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,,Arka Gdynia,Ruch Chorzow,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,,Odra Opole,Polonia Warszawa,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,,Podbeskidzie,Grodzisk M.,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,,Termalica B-B.,S. Rzeszow,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
