@@ -1,8 +1,4 @@
 gw,date,time,home,away
-16,2026-11-29,,Brno,Plzen
-16,2026-11-29,,Jablonec,FK Pardubice
-16,2026-11-29,,Slavia Prague,Ostrava
-16,2026-11-29,,Zlin,Sparta Prague
 12,2026-12-02,,Liberec,Ostrava
 17,2026-12-04,,FK Pardubice,Slavia Prague
 17,2026-12-05,,Liberec,Brno
@@ -108,3 +104,11 @@ gw,date,time,home,away
 29,2027-04-17,,Slavia Prague,Sigma Olomouc
 29,2027-04-17,,Teplice,Ostrava
 29,2027-04-17,,Zlin,Mlada Boleslav
+30,2027-04-24,,Bohemians,Teplice
+30,2027-04-24,,FK Pardubice,Hradec Kralove
+30,2027-04-24,,Liberec,Plzen
+30,2027-04-24,,Mlada Boleslav,Artis Brno
+30,2027-04-24,,Ostrava,Zlin
+30,2027-04-24,,Sigma Olomouc,Jablonec
+30,2027-04-24,,Slovacko,Slavia Prague
+30,2027-04-24,,Sparta Prague,Brno
