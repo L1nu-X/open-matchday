@@ -21,6 +21,7 @@ gw,date,time,home,away
 23,2026-12-12,,Warrington Rylands,Alfreton
 23,2026-12-12,,Whitby,Quorn
 19,2026-12-15,,Ashton Utd,Bury
+21,2026-12-15,,Gainsborough,Alfreton
 19,2026-12-15,,Guiseley,Bamber Bridge
 24,2026-12-18,,Avro,Warrington Rylands
 24,2026-12-19,,Alfreton,Lancaster
@@ -82,6 +83,9 @@ gw,date,time,home,away
 28,2027-01-16,,Leek,Stockton
 28,2027-01-16,,Redcar Athletic,Quorn
 28,2027-01-16,,Warrington Rylands,Bury
+19,2027-01-19,,Curzon Ashton,Quorn
+20,2027-01-19,,Warrington,Guiseley
+19,2027-01-20,,Avro,Emley
 29,2027-01-23,,Alfreton,Bamber Bridge
 29,2027-01-23,,Avro,Gainsborough
 29,2027-01-23,,Cleethorpes,Ashton Utd

@@ -4,7 +4,6 @@ gw,date,time,home,away
 19,2026-12-05,,Ol. Grudziadz,Zielona Gora
 19,2026-12-05,,Podhale Nowy Targ,Kleczew
 19,2026-12-05,,Slask Wroclaw II,R. Rzeszow
-19,2026-12-05,,Swit Szczecin,Hutnik Krakow
 19,2026-12-05,,Zawisza,Bielsko-Biala
 19,2026-12-06,,Avia Swidnik,Leczna
 19,2026-12-06,,Chojniczanka,Sandecja Nowy S.
@@ -46,6 +45,7 @@ gw,date,time,home,away
 23,2027-03-13,,Sandecja Nowy S.,R. Rzeszow
 23,2027-03-13,,Tychy,Swit Szczecin
 23,2027-03-13,,Zielona Gora,Avia Swidnik
+19,2027-03-17,,Swit Szczecin,Hutnik Krakow
 24,2027-03-20,,Avia Swidnik,Tychy
 24,2027-03-20,,Bielsko-Biala,Legia II
 23,2027-03-20,,Hutnik Krakow,Pruszkow
