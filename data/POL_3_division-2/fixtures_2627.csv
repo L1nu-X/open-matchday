@@ -1,9 +1,7 @@
 gw,date,time,home,away
 16,2026-12-02,,Legia II,Sandecja Nowy S.
-19,2026-12-05,,Legia II,Pruszkow
 19,2026-12-05,,Ol. Grudziadz,Zielona Gora
 19,2026-12-05,,Podhale Nowy Targ,Kleczew
-19,2026-12-05,,Slask Wroclaw II,R. Rzeszow
 19,2026-12-05,,Zawisza,Bielsko-Biala
 19,2026-12-06,,Avia Swidnik,Leczna
 19,2026-12-06,,Chojniczanka,Sandecja Nowy S.
@@ -27,6 +25,7 @@ gw,date,time,home,away
 21,2027-02-27,,Sandecja Nowy S.,Swit Szczecin
 21,2027-02-27,,Tychy,R. Rzeszow
 21,2027-02-27,,Zielona Gora,Zawisza
+19,2027-03-03,,Slask Wroclaw II,R. Rzeszow
 22,2027-03-06,,Hutnik Krakow,Zielona Gora
 22,2027-03-06,,Kleczew,Legia II
 22,2027-03-06,,Leczna,Sandecja Nowy S.
@@ -45,6 +44,7 @@ gw,date,time,home,away
 23,2027-03-13,,Sandecja Nowy S.,R. Rzeszow
 23,2027-03-13,,Tychy,Swit Szczecin
 23,2027-03-13,,Zielona Gora,Avia Swidnik
+19,2027-03-17,,Legia II,Pruszkow
 19,2027-03-17,,Swit Szczecin,Hutnik Krakow
 24,2027-03-20,,Avia Swidnik,Tychy
 24,2027-03-20,,Bielsko-Biala,Legia II
