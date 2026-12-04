@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-04T00:11:30Z",
+  "generated_utc": "2026-12-04T13:20:21Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -162,7 +162,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 111,
-      "fixtures": 0,
+      "fixtures": 16,
       "errors": [],
       "latest": "2026-12-03"
     },
@@ -993,10 +993,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 162,
-      "fixtures": 3,
+      "results": 163,
+      "fixtures": 2,
       "errors": [],
-      "latest": "2026-12-03"
+      "latest": "2026-12-04"
     },
     {
       "league": "Liga de Expansión MX",
@@ -1035,10 +1035,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 365,
-      "fixtures": 32,
+      "results": 366,
+      "fixtures": 31,
       "errors": [],
-      "latest": "2026-11-29"
+      "latest": "2026-12-04"
     },
     {
       "league": "A-Leagues",
