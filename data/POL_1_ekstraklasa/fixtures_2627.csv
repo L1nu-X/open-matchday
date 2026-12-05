@@ -1,6 +1,4 @@
 gw,date,time,home,away
-17,2026-12-04,,Wieczysta Krakow,Korona Kielce
-17,2026-12-04,,Zaglebie,Wisla
 17,2026-12-05,,Cracovia,Widzew Lodz
 17,2026-12-05,,GKS Katowice,Legia
 17,2026-12-05,,Motor Lublin,Lech Poznan
@@ -109,3 +107,12 @@ gw,date,time,home,away
 28,2027-04-10,,Rakow,Wieczysta Krakow
 28,2027-04-10,,Slask Wroclaw,Motor Lublin
 28,2027-04-10,,Wisla,Widzew Lodz
+29,2027-04-17,,Cracovia,Piast Gliwice
+29,2027-04-17,,GKS Katowice,Korona Kielce
+29,2027-04-17,,Gornik Zabrze,Widzew Lodz
+29,2027-04-17,,Lech Poznan,Legia
+29,2027-04-17,,Radomiak Radom,Pogon Szczecin
+29,2027-04-17,,Rakow,Wisla
+29,2027-04-17,,Wieczysta Krakow,Slask Wroclaw
+29,2027-04-17,,Wisla Plock,Jagiellonia
+29,2027-04-17,,Zaglebie,Motor Lublin

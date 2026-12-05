@@ -1,8 +1,4 @@
 gw,date,time,home,away
-17,2026-12-04,,Caerau Ely,Carmarthen Town
-17,2026-12-04,,Caerphilly,Pure Swansea
-17,2026-12-04,,Newport City,Cardiff Draconians
-17,2026-12-04,,Pontypridd,Baglan Dragons
 17,2026-12-05,,Llantwit Major,Aberystwyth
 17,2026-12-05,,Pontardawe,Trethomas Bluebirds
 17,2026-12-05,,Treowen,Llanelli
@@ -105,3 +101,6 @@ gw,date,time,home,away
 28,2027-04-02,,Llanelli,Caerau Ely
 28,2027-04-02,,Newport City,Afan Lido
 28,2027-04-02,,Pontypridd,Cardiff Draconians
+28,2027-04-03,,Aberystwyth,Ynyshir Albions
+28,2027-04-03,,Llantwit Major,Trethomas Bluebirds
+28,2027-04-03,,Treowen,Pure Swansea
