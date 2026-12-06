@@ -1,7 +1,4 @@
 gw,date,time,home,away
-15,2026-12-05,,Karpaty Lviv,Obolon
-15,2026-12-05,,LNZ Cherkasy,Kolos Kovalivka
-15,2026-12-05,,Polissya Zhytomyr,Epitsentr
 15,2026-12-06,,Bukovyna,Ch. Odesa
 15,2026-12-06,,Dyn. Kyiv,FC Kharkiv
 15,2026-12-07,,FK Zorya Luhansk,Kudrivka
@@ -110,3 +107,11 @@ gw,date,time,home,away
 28,2027-05-22,,Livyi Bereg,Shakhtar Donetsk
 28,2027-05-22,,Obolon,Dyn. Kyiv
 28,2027-05-22,,Polissya Zhytomyr,LNZ Cherkasy
+29,2027-05-29,,Bukovyna,Shakhtar Donetsk
+29,2027-05-29,,Ch. Odesa,Dyn. Kyiv
+29,2027-05-29,,FC Kharkiv,Kudrivka
+29,2027-05-29,,FK Zorya Luhansk,Obolon
+29,2027-05-29,,Kolos Kovalivka,Livyi Bereg
+29,2027-05-29,,LNZ Cherkasy,Epitsentr
+29,2027-05-29,,Polissya Zhytomyr,Karpaty Lviv
+29,2027-05-29,,Veres-Rivne,Kryvbas

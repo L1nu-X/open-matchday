@@ -1,10 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-08-10,,Fakel Voronezh,Akhmat Grozny,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-14,,Orenburg,Lokomotiv Moscow,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,,CSKA Moscow,Fakel Voronezh,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,,FK Rostov,Rubin Kazan,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,,Krasnodar,Akhmat Grozny,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,,Rodina Moscow,Akron Togliatti,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-08-16,,Baltika,Spartak Moscow,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-08-16,,Krylya Sovetov,Dynamo Makhachkala,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-08-16,,Zenit,Dynamo Moscow,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +98,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-11-29,,Orenburg,Rodina Moscow,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-30,,Fakel Voronezh,Spartak Moscow,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-04,,Dynamo Makhachkala,Krylya Sovetov,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,,Akhmat Grozny,Lokomotiv Moscow,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,,Akron Togliatti,Orenburg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,,Rodina Moscow,CSKA Moscow,7,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,,Zenit,Baltika,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
