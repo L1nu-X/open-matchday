@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-08-16,,Liberec,Slavia Prague,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-16,,Ostrava,Artis Brno,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-22,,Artis Brno,Sparta Prague,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-22,,Mlada Boleslav,Slovacko,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-22,,Slavia Prague,Bohemians,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +102,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 17,2026-12-05,,Sigma Olomouc,Artis Brno,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-05,,Slovacko,Jablonec,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-05,,Sparta Prague,Mlada Boleslav,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,,Bohemians,Zlin,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,,Ostrava,Hradec Kralove,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,,Plzen,Teplice,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway

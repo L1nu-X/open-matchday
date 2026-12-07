@@ -1,7 +1,4 @@
 gw,date,time,home,away
-17,2026-12-06,,Polonia Warszawa,Podbeskidzie
-17,2026-12-06,,Ruch Chorzow,Puszcza
-17,2026-12-06,,S. Rzeszow,Warta Poznan
 17,2026-12-07,,Polonia Bytom,Termalica B-B.
 18,2026-12-11,,Arka Gdynia,Odra Opole
 18,2026-12-11,,Podbeskidzie,Legnica
@@ -111,3 +108,12 @@ gw,date,time,home,away
 29,2027-04-24,,Polonia Bytom,Skierniewice
 29,2027-04-24,,S. Rzeszow,Podbeskidzie
 29,2027-04-24,,Termalica B-B.,Arka Gdynia
+30,2027-05-01,,Arka Gdynia,Chrobry Glogow
+30,2027-05-01,,Odra Opole,Polonia Bytom
+30,2027-05-01,,Polonia Warszawa,LKS Lodz
+30,2027-05-01,,Puszcza,S. Rzeszow
+30,2027-05-01,,Ruch Chorzow,Pogon Siedlce
+30,2027-05-01,,Skierniewice,Lechia Gdansk
+30,2027-05-01,,Stal Mielec,Grodzisk M.
+30,2027-05-01,,Termalica B-B.,Legnica
+30,2027-05-01,,Warta Poznan,Podbeskidzie
