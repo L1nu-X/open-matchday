@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-09T10:07:33Z",
+  "generated_utc": "2026-12-10T13:26:26Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -20,19 +20,13 @@
     },
     {
       "league": "La Liga",
-      "folder": "data/ESP_1_la-liga",
-      "dropped_fd": 0,
-      "dropped_dup_fixtures": 0,
-      "dropped_reversed_dupes": 0,
-      "dropped_stale_postponed": 0,
-      "dropped_rearranged_fixtures": 0,
-      "corners": 0,
-      "results": 151,
-      "fixtures": 229,
+      "folder": "ESP_1_la-liga",
+      "results": 0,
+      "fixtures": 0,
       "errors": [
-        "fotmob corners: HTTP Error 401: Unauthorized"
+        "ESP_1_la-liga: conflicting repeat home/away fixtures — [(('rayovallecano', 'athleticbilbao'), [('2026-10-10', 'fd.co.uk', 7), ('2026-12-09', 'fixturedl', 8)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
       ],
-      "latest": "2026-12-07"
+      "latest": ""
     },
     {
       "league": "Bundesliga",
@@ -91,10 +85,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 99,
-      "fixtures": 45,
+      "results": 108,
+      "fixtures": 36,
       "errors": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "UEFA Europa League",
@@ -287,10 +281,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 236,
-      "fixtures": 316,
+      "results": 240,
+      "fixtures": 312,
       "errors": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "EFL League One",
@@ -329,10 +323,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 251,
-      "fixtures": 301,
+      "results": 255,
+      "fixtures": 297,
       "errors": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "National League North",
@@ -725,10 +719,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 89,
+      "results": 112,
+      "fixtures": 88,
       "errors": [],
-      "latest": "2026-12-05"
+      "latest": "2026-12-09"
     },
     {
       "league": "Cymru North",
@@ -796,9 +790,9 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 105,
-      "fixtures": 111,
+      "fixtures": 110,
       "errors": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     {
       "league": "Cyprus League",
@@ -879,10 +873,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 184,
-      "fixtures": 267,
+      "results": 187,
+      "fixtures": 264,
       "errors": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     {
       "league": "Serie B",
@@ -893,10 +887,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 155,
-      "fixtures": 225,
+      "results": 160,
+      "fixtures": 220,
       "errors": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "Ligue 2",
