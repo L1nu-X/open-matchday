@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-10T13:26:26Z",
+  "generated_utc": "2026-12-11T14:06:25Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -99,10 +99,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 90,
-      "fixtures": 54,
+      "results": 108,
+      "fixtures": 36,
       "errors": [],
-      "latest": "2026-11-26"
+      "latest": "2026-12-10"
     },
     {
       "league": "UEFA Conference League",
@@ -113,10 +113,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 72,
-      "fixtures": 36,
+      "results": 90,
+      "fixtures": 18,
       "errors": [],
-      "latest": "2026-11-26"
+      "latest": "2026-12-10"
     },
     {
       "league": "EFL Cup (Carabao Cup)",
@@ -295,10 +295,10 @@
       "dropped_stale_postponed": 1,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 204,
-      "fixtures": 348,
+      "results": 205,
+      "fixtures": 347,
       "errors": [],
-      "latest": "2026-12-05"
+      "latest": "2026-12-10"
     },
     {
       "league": "EFL League Two",
@@ -691,10 +691,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 112,
+      "results": 108,
+      "fixtures": 111,
       "errors": [],
-      "latest": "2026-12-06"
+      "latest": "2026-12-10"
     },
     {
       "league": "Pro League U21",
@@ -719,8 +719,8 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 112,
-      "fixtures": 88,
+      "results": 111,
+      "fixtures": 89,
       "errors": [],
       "latest": "2026-12-09"
     },
@@ -981,10 +981,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 165,
-      "fixtures": 2,
+      "results": 166,
+      "fixtures": 1,
       "errors": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-11"
     },
     {
       "league": "Liga de Expansión MX",
@@ -1037,10 +1037,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 33,
-      "fixtures": 123,
+      "results": 35,
+      "fixtures": 121,
       "errors": [],
-      "latest": "2026-12-06"
+      "latest": "2026-12-11"
     },
     {
       "league": "Chinese Super League",
