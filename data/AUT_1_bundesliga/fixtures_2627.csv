@@ -1,37 +1,37 @@
 gw,date,time,home,away
-17,2027-01-23,,A. Lustenau,Salzburg
-17,2027-01-23,,Austria Vienna,Grazer AK
-17,2027-01-23,,Hartberg,SK Rapid
+17,2027-01-22,,Austria Vienna,Grazer AK
 17,2027-01-23,,Ried,Altach
-17,2027-01-23,,Sturm Graz,Wolfsberger AC
 17,2027-01-23,,Tirol,LASK
+17,2027-01-24,,A. Lustenau,Salzburg
+17,2027-01-24,,Hartberg,SK Rapid
+17,2027-01-24,,Sturm Graz,Wolfsberger AC
+18,2027-01-29,,Wolfsberger AC,Hartberg
 18,2027-01-30,,Altach,A. Lustenau
 18,2027-01-30,,Grazer AK,Tirol
-18,2027-01-30,,LASK,Sturm Graz
-18,2027-01-30,,SK Rapid,Austria Vienna
-18,2027-01-30,,Salzburg,Ried
-18,2027-01-30,,Wolfsberger AC,Hartberg
+18,2027-01-31,,LASK,Sturm Graz
+18,2027-01-31,,SK Rapid,Austria Vienna
+18,2027-01-31,,Salzburg,Ried
+19,2027-02-05,,Austria Vienna,Altach
 19,2027-02-06,,A. Lustenau,Sturm Graz
-19,2027-02-06,,Austria Vienna,Altach
-19,2027-02-06,,Grazer AK,Ried
-19,2027-02-06,,Hartberg,Salzburg
-19,2027-02-06,,LASK,Wolfsberger AC
 19,2027-02-06,,Tirol,SK Rapid
-20,2027-02-13,,Altach,LASK
+19,2027-02-07,,Grazer AK,Ried
+19,2027-02-07,,Hartberg,Salzburg
+19,2027-02-07,,LASK,Wolfsberger AC
+20,2027-02-12,,Wolfsberger AC,Grazer AK
 20,2027-02-13,,Austria Vienna,Hartberg
-20,2027-02-13,,Ried,A. Lustenau
 20,2027-02-13,,Salzburg,Tirol
-20,2027-02-13,,Sturm Graz,SK Rapid
-20,2027-02-13,,Wolfsberger AC,Grazer AK
-21,2027-02-20,,A. Lustenau,Austria Vienna
-21,2027-02-20,,Grazer AK,LASK
-21,2027-02-20,,Hartberg,Tirol
-21,2027-02-20,,Ried,Sturm Graz
-21,2027-02-20,,SK Rapid,Salzburg
-21,2027-02-20,,Wolfsberger AC,Altach
-22,2027-02-27,,Altach,SK Rapid
-22,2027-02-27,,Austria Vienna,Ried
-22,2027-02-27,,LASK,A. Lustenau
-22,2027-02-27,,Salzburg,Grazer AK
-22,2027-02-27,,Sturm Graz,Hartberg
-22,2027-02-27,,Tirol,Wolfsberger AC
+20,2027-02-14,,Altach,LASK
+20,2027-02-14,,Ried,A. Lustenau
+20,2027-02-14,,Sturm Graz,SK Rapid
+21,2027-02-21,,A. Lustenau,Austria Vienna
+21,2027-02-21,,Grazer AK,LASK
+21,2027-02-21,,Hartberg,Tirol
+21,2027-02-21,,Ried,Sturm Graz
+21,2027-02-21,,SK Rapid,Salzburg
+21,2027-02-21,,Wolfsberger AC,Altach
+22,2027-02-28,,Altach,SK Rapid
+22,2027-02-28,,Austria Vienna,Ried
+22,2027-02-28,,LASK,A. Lustenau
+22,2027-02-28,,Salzburg,Grazer AK
+22,2027-02-28,,Sturm Graz,Hartberg
+22,2027-02-28,,Tirol,Wolfsberger AC
