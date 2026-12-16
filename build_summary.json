@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-15T18:45:21Z",
+  "generated_utc": "2026-12-16T11:21:48Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -127,10 +127,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 84,
-      "fixtures": 4,
+      "results": 85,
+      "fixtures": 3,
       "errors": [],
-      "latest": "2026-10-29"
+      "latest": "2026-12-15"
     },
     {
       "league": "FA Cup",
@@ -155,10 +155,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 17,
+      "results": 116,
+      "fixtures": 12,
       "errors": [],
-      "latest": "2026-12-03"
+      "latest": "2026-12-15"
     },
     {
       "league": "Coppa Italia",
@@ -169,10 +169,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 31,
+      "results": 32,
       "fixtures": 5,
       "errors": [],
-      "latest": "2026-12-03"
+      "latest": "2026-12-15"
     },
     {
       "league": "DFB-Pokal",
@@ -295,10 +295,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 216,
-      "fixtures": 336,
+      "results": 219,
+      "fixtures": 333,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "EFL League Two",
@@ -309,10 +309,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 225,
-      "fixtures": 327,
+      "results": 226,
+      "fixtures": 326,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "National League",
@@ -351,10 +351,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 115,
-      "fixtures": 114,
+      "results": 117,
+      "fixtures": 125,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Northern Premier League",
@@ -365,10 +365,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 117,
-      "fixtures": 122,
+      "results": 109,
+      "fixtures": 119,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish Premiership",
@@ -393,10 +393,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 88,
-      "fixtures": 92,
+      "results": 89,
+      "fixtures": 91,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish League One",
@@ -407,10 +407,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 89,
-      "fixtures": 91,
+      "results": 90,
+      "fixtures": 90,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish League Two",
@@ -421,10 +421,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 83,
-      "fixtures": 97,
+      "results": 84,
+      "fixtures": 96,
       "errors": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "2. Bundesliga",
@@ -776,7 +776,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 106,
-      "fixtures": 96,
+      "fixtures": 98,
       "errors": [],
       "latest": "2026-12-14"
     },
@@ -803,10 +803,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 97,
+      "results": 98,
       "fixtures": 84,
       "errors": [],
-      "latest": "2026-12-14"
+      "latest": "2026-12-15"
     },
     {
       "league": "Nike Liga",
