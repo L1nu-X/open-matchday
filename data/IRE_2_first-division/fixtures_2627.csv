@@ -1,1 +1,106 @@
 gw,date,time,home,away
+1,2027-02-05,,Athlone,Bray
+1,2027-02-05,,Finn Harps,Drogheda
+1,2027-02-05,,Kerry,Cobh Ramblers
+1,2027-02-05,,Limerick,Wexford
+1,2027-02-06,,Longford,Sligo Rovers
+2,2027-02-12,,Bray,Kerry
+2,2027-02-12,,Cobh Ramblers,Finn Harps
+2,2027-02-12,,Drogheda,Athlone
+2,2027-02-12,,Wexford,Longford
+2,2027-02-13,,Sligo Rovers,Limerick
+3,2027-02-19,,Bray,Limerick
+3,2027-02-19,,Drogheda,Cobh Ramblers
+3,2027-02-19,,Finn Harps,Kerry
+3,2027-02-20,,Longford,Athlone
+3,2027-02-20,,Sligo Rovers,Wexford
+4,2027-02-26,,Athlone,Sligo Rovers
+4,2027-02-26,,Cobh Ramblers,Bray
+4,2027-02-26,,Kerry,Drogheda
+4,2027-02-26,,Limerick,Longford
+4,2027-02-26,,Wexford,Finn Harps
+5,2027-03-05,,Bray,Sligo Rovers
+5,2027-03-05,,Cobh Ramblers,Limerick
+5,2027-03-05,,Drogheda,Longford
+5,2027-03-05,,Finn Harps,Athlone
+5,2027-03-05,,Kerry,Wexford
+6,2027-03-12,,Athlone,Kerry
+6,2027-03-12,,Limerick,Drogheda
+6,2027-03-12,,Longford,Bray
+6,2027-03-12,,Sligo Rovers,Finn Harps
+6,2027-03-12,,Wexford,Cobh Ramblers
+7,2027-03-15,,Bray,Wexford
+7,2027-03-15,,Cobh Ramblers,Athlone
+7,2027-03-15,,Drogheda,Sligo Rovers
+7,2027-03-15,,Finn Harps,Longford
+7,2027-03-15,,Kerry,Limerick
+8,2027-03-19,,Athlone,Limerick
+8,2027-03-19,,Drogheda,Wexford
+8,2027-03-19,,Finn Harps,Bray
+8,2027-03-20,,Longford,Cobh Ramblers
+8,2027-03-20,,Sligo Rovers,Kerry
+9,2027-04-02,,Bray,Drogheda
+9,2027-04-02,,Cobh Ramblers,Sligo Rovers
+9,2027-04-02,,Kerry,Longford
+9,2027-04-02,,Limerick,Finn Harps
+9,2027-04-02,,Wexford,Athlone
+10,2027-04-05,,Bray,Athlone
+10,2027-04-05,,Cobh Ramblers,Kerry
+10,2027-04-05,,Drogheda,Finn Harps
+10,2027-04-05,,Sligo Rovers,Longford
+10,2027-04-05,,Wexford,Limerick
+11,2027-04-09,,Athlone,Drogheda
+11,2027-04-09,,Finn Harps,Cobh Ramblers
+11,2027-04-09,,Kerry,Bray
+11,2027-04-09,,Limerick,Sligo Rovers
+11,2027-04-10,,Longford,Wexford
+12,2027-04-16,,Athlone,Longford
+12,2027-04-16,,Cobh Ramblers,Drogheda
+12,2027-04-16,,Kerry,Finn Harps
+12,2027-04-16,,Limerick,Bray
+12,2027-04-16,,Wexford,Sligo Rovers
+13,2027-04-23,,Bray,Cobh Ramblers
+13,2027-04-23,,Drogheda,Kerry
+13,2027-04-23,,Finn Harps,Wexford
+13,2027-04-24,,Longford,Limerick
+13,2027-04-24,,Sligo Rovers,Athlone
+14,2027-04-30,,Athlone,Cobh Ramblers
+14,2027-04-30,,Limerick,Kerry
+14,2027-04-30,,Longford,Finn Harps
+14,2027-04-30,,Sligo Rovers,Drogheda
+14,2027-04-30,,Wexford,Bray
+15,2027-05-03,,Bray,Longford
+15,2027-05-03,,Cobh Ramblers,Wexford
+15,2027-05-03,,Drogheda,Limerick
+15,2027-05-03,,Finn Harps,Sligo Rovers
+15,2027-05-03,,Kerry,Athlone
+16,2027-05-07,,Athlone,Finn Harps
+16,2027-05-07,,Limerick,Cobh Ramblers
+16,2027-05-07,,Wexford,Kerry
+16,2027-05-08,,Longford,Drogheda
+16,2027-05-08,,Sligo Rovers,Bray
+17,2027-05-14,,Bray,Finn Harps
+17,2027-05-14,,Cobh Ramblers,Longford
+17,2027-05-14,,Kerry,Sligo Rovers
+17,2027-05-14,,Limerick,Athlone
+17,2027-05-14,,Wexford,Drogheda
+18,2027-05-21,,Athlone,Wexford
+18,2027-05-21,,Drogheda,Bray
+18,2027-05-21,,Finn Harps,Limerick
+18,2027-05-22,,Longford,Kerry
+18,2027-05-22,,Sligo Rovers,Cobh Ramblers
+19,2027-05-28,,Athlone,Sligo Rovers
+19,2027-05-28,,Cobh Ramblers,Bray
+19,2027-05-28,,Kerry,Drogheda
+19,2027-05-28,,Limerick,Longford
+19,2027-05-28,,Wexford,Finn Harps
+20,2027-06-04,,Bray,Limerick
+20,2027-06-04,,Drogheda,Cobh Ramblers
+20,2027-06-04,,Finn Harps,Kerry
+20,2027-06-04,,Longford,Athlone
+20,2027-06-04,,Sligo Rovers,Wexford
+21,2027-06-18,,Athlone,Kerry
+21,2027-06-18,,Limerick,Drogheda
+21,2027-06-18,,Wexford,Cobh Ramblers
+21,2027-06-19,,Longford,Bray
+21,2027-06-19,,Sligo Rovers,Finn Harps
