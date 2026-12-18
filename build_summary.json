@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-17T05:02:42Z",
+  "generated_utc": "2026-12-18T04:19:43Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -113,10 +113,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 90,
-      "fixtures": 18,
+      "results": 108,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-12-10"
+      "latest": "2026-12-17"
     },
     {
       "league": "EFL Cup (Carabao Cup)",
@@ -127,10 +127,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 87,
-      "fixtures": 1,
+      "results": 88,
+      "fixtures": 4,
       "errors": [],
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     {
       "league": "FA Cup",
@@ -155,10 +155,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 123,
-      "fixtures": 4,
+      "results": 127,
+      "fixtures": 0,
       "errors": [],
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     {
       "league": "Coppa Italia",
@@ -184,7 +184,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 59,
-      "fixtures": 6,
+      "fixtures": 4,
       "errors": [],
       "latest": "2026-12-02"
     },
@@ -197,10 +197,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 111,
+      "results": 112,
       "fixtures": 8,
       "errors": [],
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     {
       "league": "Taça de Portugal",
@@ -211,10 +211,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 132,
-      "fixtures": 5,
+      "results": 134,
+      "fixtures": 3,
       "errors": [],
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     {
       "league": "Scottish Cup",
@@ -344,7 +344,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 117,
-      "fixtures": 125,
+      "fixtures": 112,
       "errors": [],
       "latest": "2026-12-15"
     },
@@ -586,10 +586,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 109,
-      "fixtures": 2,
+      "results": 110,
+      "fixtures": 1,
       "errors": [],
-      "latest": "2026-12-13"
+      "latest": "2026-12-17"
     },
     {
       "league": "Liga I",
@@ -656,10 +656,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 103,
-      "fixtures": 118,
+      "results": 104,
+      "fixtures": 117,
       "errors": [],
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     {
       "league": "I Liga",
