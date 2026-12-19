@@ -1,1 +1,113 @@
 gw,date,time,home,away
+1,2027-03-05,,Atyrau,Ordabasy
+1,2027-03-05,,FC Astana,Ulytau
+1,2027-03-05,,Kaspij Aktau,Kairat Almaty
+1,2027-03-05,,Shakhter Karagandy,Ertis Pavlodar
+1,2027-03-05,,Tobol,Kyzylzhar
+1,2027-03-05,,Turan,Altai
+1,2027-03-05,,Yelimay Semey,Okzhetpes
+1,2027-03-05,,Zhenis,Aktobe
+2,2027-03-12,,Altai,Shakhter Karagandy
+2,2027-03-12,,Ertis Pavlodar,Tobol
+2,2027-03-12,,FC Astana,Yelimay Semey
+2,2027-03-12,,Kairat Almaty,Atyrau
+2,2027-03-12,,Kyzylzhar,Zhenis
+2,2027-03-12,,Okzhetpes,Kaspij Aktau
+2,2027-03-12,,Ordabasy,Turan
+2,2027-03-12,,Ulytau,Aktobe
+3,2027-03-19,,Aktobe,Kyzylzhar
+3,2027-03-19,,Atyrau,Okzhetpes
+3,2027-03-19,,Kaspij Aktau,FC Astana
+3,2027-03-19,,Shakhter Karagandy,Ordabasy
+3,2027-03-19,,Tobol,Altai
+3,2027-03-19,,Turan,Kairat Almaty
+3,2027-03-19,,Yelimay Semey,Ulytau
+3,2027-03-19,,Zhenis,Ertis Pavlodar
+4,2027-04-02,,Altai,Zhenis
+4,2027-04-02,,Ertis Pavlodar,Aktobe
+4,2027-04-02,,FC Astana,Atyrau
+4,2027-04-02,,Kairat Almaty,Shakhter Karagandy
+4,2027-04-02,,Okzhetpes,Turan
+4,2027-04-02,,Ordabasy,Tobol
+4,2027-04-02,,Ulytau,Kyzylzhar
+4,2027-04-02,,Yelimay Semey,Kaspij Aktau
+5,2027-04-09,,Aktobe,Altai
+5,2027-04-09,,Atyrau,Yelimay Semey
+5,2027-04-09,,Kaspij Aktau,Ulytau
+5,2027-04-09,,Kyzylzhar,Ertis Pavlodar
+5,2027-04-09,,Shakhter Karagandy,Okzhetpes
+5,2027-04-09,,Tobol,Kairat Almaty
+5,2027-04-09,,Turan,FC Astana
+5,2027-04-09,,Zhenis,Ordabasy
+6,2027-04-17,,Altai,Kyzylzhar
+6,2027-04-17,,FC Astana,Shakhter Karagandy
+6,2027-04-17,,Kairat Almaty,Zhenis
+6,2027-04-17,,Kaspij Aktau,Atyrau
+6,2027-04-17,,Okzhetpes,Tobol
+6,2027-04-17,,Ordabasy,Aktobe
+6,2027-04-17,,Ulytau,Ertis Pavlodar
+6,2027-04-17,,Yelimay Semey,Turan
+7,2027-04-23,,Aktobe,Kairat Almaty
+7,2027-04-23,,Atyrau,Ulytau
+7,2027-04-23,,Ertis Pavlodar,Altai
+7,2027-04-23,,Kyzylzhar,Ordabasy
+7,2027-04-23,,Shakhter Karagandy,Yelimay Semey
+7,2027-04-23,,Tobol,FC Astana
+7,2027-04-23,,Turan,Kaspij Aktau
+7,2027-04-23,,Zhenis,Okzhetpes
+8,2027-05-01,,Atyrau,Turan
+8,2027-05-01,,FC Astana,Zhenis
+8,2027-05-01,,Kairat Almaty,Kyzylzhar
+8,2027-05-01,,Kaspij Aktau,Shakhter Karagandy
+8,2027-05-01,,Okzhetpes,Aktobe
+8,2027-05-01,,Ordabasy,Ertis Pavlodar
+8,2027-05-01,,Ulytau,Altai
+8,2027-05-01,,Yelimay Semey,Tobol
+9,2027-05-07,,Aktobe,FC Astana
+9,2027-05-07,,Altai,Ordabasy
+9,2027-05-07,,Ertis Pavlodar,Kairat Almaty
+9,2027-05-07,,Kyzylzhar,Okzhetpes
+9,2027-05-07,,Shakhter Karagandy,Atyrau
+9,2027-05-07,,Tobol,Kaspij Aktau
+9,2027-05-07,,Turan,Ulytau
+9,2027-05-07,,Zhenis,Yelimay Semey
+10,2027-05-14,,Atyrau,Tobol
+10,2027-05-14,,FC Astana,Kyzylzhar
+10,2027-05-14,,Kairat Almaty,Altai
+10,2027-05-14,,Kaspij Aktau,Zhenis
+10,2027-05-14,,Okzhetpes,Ertis Pavlodar
+10,2027-05-14,,Turan,Shakhter Karagandy
+10,2027-05-14,,Ulytau,Ordabasy
+10,2027-05-14,,Yelimay Semey,Aktobe
+11,2027-05-21,,Aktobe,Kaspij Aktau
+11,2027-05-21,,Altai,Okzhetpes
+11,2027-05-21,,Ertis Pavlodar,FC Astana
+11,2027-05-21,,Kyzylzhar,Yelimay Semey
+11,2027-05-21,,Ordabasy,Kairat Almaty
+11,2027-05-21,,Shakhter Karagandy,Ulytau
+11,2027-05-21,,Tobol,Turan
+11,2027-05-21,,Zhenis,Atyrau
+12,2027-05-28,,Atyrau,Aktobe
+12,2027-05-28,,FC Astana,Altai
+12,2027-05-28,,Kaspij Aktau,Kyzylzhar
+12,2027-05-28,,Okzhetpes,Ordabasy
+12,2027-05-28,,Shakhter Karagandy,Tobol
+12,2027-05-28,,Turan,Zhenis
+12,2027-05-28,,Ulytau,Kairat Almaty
+12,2027-05-28,,Yelimay Semey,Ertis Pavlodar
+13,2027-06-04,,Aktobe,Turan
+13,2027-06-04,,Altai,Yelimay Semey
+13,2027-06-04,,Ertis Pavlodar,Kaspij Aktau
+13,2027-06-04,,Kairat Almaty,Okzhetpes
+13,2027-06-04,,Kyzylzhar,Atyrau
+13,2027-06-04,,Ordabasy,FC Astana
+13,2027-06-04,,Tobol,Ulytau
+13,2027-06-04,,Zhenis,Shakhter Karagandy
+14,2027-06-18,,Atyrau,Ertis Pavlodar
+14,2027-06-18,,FC Astana,Kairat Almaty
+14,2027-06-18,,Kaspij Aktau,Altai
+14,2027-06-18,,Shakhter Karagandy,Aktobe
+14,2027-06-18,,Tobol,Zhenis
+14,2027-06-18,,Turan,Kyzylzhar
+14,2027-06-18,,Ulytau,Okzhetpes
+14,2027-06-18,,Yelimay Semey,Ordabasy
