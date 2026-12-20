@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-12,2026-10-17,,Ebbsfleet,Weston-super-Mare,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,Farnborough,Dag & Red,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,Folkestone,AFC Totton,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,Maidstone,Maidenhead,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,Slough,Horsham FC,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-28,2026-10-17,,Tonbridge,Hemel Hempstead,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-20,,Ebbsfleet,Horsham FC,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-24,,Chelmsford,Tonbridge,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-24,,Dag & Red,Chesham,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-24,,Ebbsfleet,Maidenhead,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -116,3 +109,14 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-12,,Hemel Hempstead,Braintree,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-15,,Torquay,Dover,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-15,,Weston-super-Mare,Billericay,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Billericay,AFC Totton,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Chesham,Braintree,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Dorking,Maidenhead,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Folkestone,Ebbsfleet,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Hampton & Richmond,Weston-super-Mare,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Hemel Hempstead,Farnborough,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Maidstone,Walton & Hersham,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Salisbury,Horsham FC,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Slough,Dover,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Torquay,Tonbridge,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-19,,Truro,Chelmsford,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
