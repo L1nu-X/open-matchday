@@ -126,3 +126,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-14,20:15,SL Benfica,SC Braga,3,2,H,1,0,H,27,12,10,5,9,12,8,4,,,,,2,4,0,0,,fixturedl
 15,2026-12-19,19:00,FC Alverca,Gil Vicente FC,0,1,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 15,2026-12-19,21:30,FC Arouca,Casa Pia AC,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+15,2026-12-20,16:30,CD Nacional,Moreirense FC,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+15,2026-12-20,19:00,Estrela Amadora,Marítimo M.,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+15,2026-12-20,21:30,Santa Clara,Vitória SC,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl

@@ -139,3 +139,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-12-19,11:30,Konyaspor,Eyüpspor,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
 16,2026-12-19,14:00,Istanbul Basaksehir,Erzurumspor,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
 16,2026-12-19,17:00,Galatasaray,Alanyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+16,2026-12-20,11:30,Gençlerbirligi,Çorum,2,1,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+16,2026-12-20,14:00,Samsunspor,Gaziantep,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+16,2026-12-20,17:00,Besiktas,Çaykur Rizespor,3,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
