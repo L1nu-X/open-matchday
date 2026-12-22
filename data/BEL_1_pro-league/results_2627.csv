@@ -125,12 +125,12 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-13,15:00,Club Brugge,KVC Westerlo,2,1,H,2,0,H,15,14,5,3,4,9,9,4,,,,,0,1,0,0,,espn
 14,2026-12-13,17:30,KV Mechelen,Union St.-Gilloise,0,4,A,0,2,A,7,17,2,5,12,11,3,4,,,,,2,2,0,0,,espn
 14,2026-12-13,18:15,KAA Gent,Sint-Truidense,2,2,D,0,1,A,8,18,4,10,7,8,4,6,,,,,4,5,0,1,,espn
-15,2026-12-18,20:45,Antwerp,OH Leuven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-19,16:00,Waasland-Beveren,KV Mechelen,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-19,18:15,Cercle Brugge KSV,Zulte-Waregem,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-19,20:45,Lommel SK,RAAL La Louvière,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-19,20:45,Royal Charleroi SC,Racing Genk,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-20,13:30,Standard Liege,Anderlecht,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-20,16:00,Sint-Truidense,KV Kortrijk,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-20,18:30,Union St.-Gilloise,Club Brugge,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-12-20,19:15,KVC Westerlo,KAA Gent,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
+15,2026-12-18,19:45,Antwerp,OH Leuven,1,0,H,1,0,H,14,14,2,3,19,15,3,8,,,,,3,3,1,0,,espn
+15,2026-12-19,15:00,Waasland-Beveren,KV Mechelen,1,1,D,0,1,A,16,4,6,3,11,13,3,1,,,,,2,1,0,0,,espn
+15,2026-12-19,17:15,Cercle Brugge KSV,Zulte-Waregem,3,3,D,1,1,D,11,18,7,13,17,14,6,2,,,,,1,3,0,0,,espn
+15,2026-12-19,19:45,Lommel SK,RAAL La Louvière,3,3,D,1,1,D,16,12,7,5,7,11,5,0,,,,,1,1,0,0,,espn
+15,2026-12-19,19:45,Royal Charleroi SC,Racing Genk,2,3,A,1,1,D,17,11,7,7,6,11,4,7,,,,,0,0,0,0,,espn
+15,2026-12-20,12:30,Standard Liege,Anderlecht,0,2,A,0,1,A,12,9,1,6,20,18,4,3,,,,,2,5,0,0,,espn
+15,2026-12-20,15:00,Sint-Truidense,KV Kortrijk,5,1,H,2,0,H,16,7,6,4,9,14,6,5,,,,,1,1,0,0,,espn
+15,2026-12-20,17:30,Union St.-Gilloise,Club Brugge,2,2,D,2,1,H,23,6,8,2,10,11,7,2,,,,,1,2,0,0,,espn
+15,2026-12-20,18:15,KVC Westerlo,KAA Gent,3,2,H,2,0,H,12,23,8,10,14,10,4,10,,,,,1,2,0,0,,espn
