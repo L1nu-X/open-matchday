@@ -47,13 +47,11 @@ gw,date,time,home,away
 26,2027-01-09,,Marine,Scarborough
 26,2027-01-09,,Radcliffe,Southport
 26,2027-01-09,,Worksop,Buxton
+27,2027-01-12,,Brackley Town,Morecambe
 14,2027-01-12,,Southport,Macclesfield
-27,2027-01-16,,Bedford,Spalding United
-27,2027-01-16,,Brackley Town,Morecambe
 29,2027-01-16,,Chester,Harborough
 27,2027-01-16,,Chorley,King’s Lynn
 27,2027-01-16,,Darlington,Marine
-27,2027-01-16,,Hednesford,Hebburn Town
 27,2027-01-16,,Macclesfield,Spennymoor
 27,2027-01-16,,Oxford City,Radcliffe
 27,2027-01-16,,South Shields,Hereford
@@ -96,6 +94,8 @@ gw,date,time,home,away
 30,2027-01-30,,Merthyr Town,Spalding United
 30,2027-01-30,,Scarborough,Oxford City
 30,2027-01-30,,South Shields,Bedford
+27,2027-02-02,,AFC Telford,Harborough
+27,2027-02-02,,Hednesford,Hebburn Town
 31,2027-02-06,,Bedford,Marine
 31,2027-02-06,,Buxton,Scarborough
 31,2027-02-06,,Chester,Brackley Town
@@ -108,16 +108,5 @@ gw,date,time,home,away
 31,2027-02-06,,Spalding United,AFC Telford
 31,2027-02-06,,Spennymoor,King’s Lynn
 31,2027-02-06,,Worksop,Macclesfield
+27,2027-02-09,,Bedford,Spalding United
 27,2027-02-09,,Chester,Buxton
-32,2027-02-13,,AFC Telford,Southport
-32,2027-02-13,,Brackley Town,Worksop
-32,2027-02-13,,Chorley,Spennymoor
-32,2027-02-13,,Darlington,Spalding United
-32,2027-02-13,,Harborough,Hebburn Town
-32,2027-02-13,,Hednesford,Chester
-32,2027-02-13,,King’s Lynn,Hereford
-32,2027-02-13,,Macclesfield,Bedford
-32,2027-02-13,,Marine,Buxton
-32,2027-02-13,,Merthyr Town,Radcliffe
-32,2027-02-13,,Scarborough,Morecambe
-32,2027-02-13,,South Shields,Oxford City

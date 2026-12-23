@@ -1,1 +1,110 @@
 gw,date,time,home,away
+1,2027-03-13,,Kristiansund,Lillestrom
+1,2027-03-13,,Tromso,Viking
+1,2027-03-13,,Valerenga,Bodo/Glimt
+1,2027-03-14,,Fredrikstad,Brann
+1,2027-03-14,,KFUM Oslo,Rosenborg
+1,2027-03-14,,Sandefjord,Molde
+1,2027-03-14,,Sarpsborg 08,Haugesund
+1,2027-03-14,,Stromsgodset,HamKam
+2,2027-03-19,,Sandefjord,Sarpsborg 08
+2,2027-03-20,,Molde,Lillestrom
+2,2027-03-20,,Rosenborg,Kristiansund
+2,2027-03-21,,Bodo/Glimt,KFUM Oslo
+2,2027-03-21,,Brann,Valerenga
+2,2027-03-21,,HamKam,Fredrikstad
+2,2027-03-21,,Haugesund,Tromso
+2,2027-03-21,,Viking,Stromsgodset
+3,2027-04-02,,Fredrikstad,Bodo/Glimt
+3,2027-04-03,,Sarpsborg 08,Viking
+3,2027-04-03,,Valerenga,Rosenborg
+3,2027-04-04,,KFUM Oslo,Sandefjord
+3,2027-04-04,,Kristiansund,Haugesund
+3,2027-04-04,,Lillestrom,Brann
+3,2027-04-04,,Tromso,HamKam
+3,2027-04-05,,Stromsgodset,Molde
+4,2027-04-09,,HamKam,KFUM Oslo
+4,2027-04-10,,Molde,Bodo/Glimt
+4,2027-04-10,,Sarpsborg 08,Fredrikstad
+4,2027-04-11,,Haugesund,Valerenga
+4,2027-04-11,,Sandefjord,Kristiansund
+4,2027-04-11,,Stromsgodset,Brann
+4,2027-04-11,,Tromso,Rosenborg
+4,2027-04-11,,Viking,Lillestrom
+5,2027-04-16,,Valerenga,Sandefjord
+5,2027-04-17,,Fredrikstad,Tromso
+5,2027-04-17,,Rosenborg,Viking
+5,2027-04-18,,Bodo/Glimt,Sarpsborg 08
+5,2027-04-18,,Brann,Molde
+5,2027-04-18,,KFUM Oslo,Haugesund
+5,2027-04-18,,Kristiansund,HamKam
+5,2027-04-18,,Lillestrom,Stromsgodset
+6,2027-04-24,,Fredrikstad,KFUM Oslo
+6,2027-04-24,,Viking,Brann
+6,2027-04-25,,HamKam,Haugesund
+6,2027-04-25,,Lillestrom,Sandefjord
+6,2027-04-25,,Molde,Rosenborg
+6,2027-04-25,,Sarpsborg 08,Kristiansund
+6,2027-04-25,,Stromsgodset,Bodo/Glimt
+6,2027-04-25,,Tromso,Valerenga
+16,2027-04-28,,Lillestrom,Kristiansund
+16,2027-04-28,,Viking,Fredrikstad
+7,2027-05-01,,Brann,Sarpsborg 08
+7,2027-05-01,,Valerenga,Lillestrom
+7,2027-05-02,,Bodo/Glimt,HamKam
+7,2027-05-02,,Haugesund,Viking
+7,2027-05-02,,KFUM Oslo,Molde
+7,2027-05-02,,Kristiansund,Tromso
+7,2027-05-02,,Rosenborg,Fredrikstad
+7,2027-05-02,,Sandefjord,Stromsgodset
+18,2027-05-08,,Brann,Rosenborg
+18,2027-05-08,,Sandefjord,Lillestrom
+18,2027-05-08,,Viking,Haugesund
+8,2027-05-16,,Brann,Kristiansund
+8,2027-05-16,,Fredrikstad,Sandefjord
+8,2027-05-16,,Lillestrom,HamKam
+8,2027-05-16,,Molde,Sarpsborg 08
+8,2027-05-16,,Rosenborg,Haugesund
+8,2027-05-16,,Tromso,Bodo/Glimt
+8,2027-05-16,,Valerenga,Stromsgodset
+8,2027-05-16,,Viking,KFUM Oslo
+9,2027-05-21,,Bodo/Glimt,Viking
+9,2027-05-22,,Stromsgodset,Rosenborg
+9,2027-05-23,,HamKam,Molde
+9,2027-05-23,,Haugesund,Fredrikstad
+9,2027-05-23,,KFUM Oslo,Brann
+9,2027-05-23,,Kristiansund,Valerenga
+9,2027-05-23,,Sandefjord,Tromso
+9,2027-05-23,,Sarpsborg 08,Lillestrom
+10,2027-05-29,,Brann,HamKam
+10,2027-05-29,,Fredrikstad,Kristiansund
+10,2027-05-29,,Haugesund,Stromsgodset
+10,2027-05-29,,Lillestrom,Bodo/Glimt
+10,2027-05-29,,Rosenborg,Sandefjord
+10,2027-05-29,,Tromso,KFUM Oslo
+10,2027-05-29,,Valerenga,Sarpsborg 08
+10,2027-05-29,,Viking,Molde
+11,2027-06-05,,Bodo/Glimt,Brann
+11,2027-06-05,,HamKam,Viking
+11,2027-06-05,,KFUM Oslo,Kristiansund
+11,2027-06-05,,Lillestrom,Tromso
+11,2027-06-05,,Molde,Valerenga
+11,2027-06-05,,Sandefjord,Haugesund
+11,2027-06-05,,Sarpsborg 08,Rosenborg
+11,2027-06-05,,Stromsgodset,Fredrikstad
+12,2027-06-19,,Fredrikstad,Viking
+12,2027-06-19,,Haugesund,Lillestrom
+12,2027-06-19,,KFUM Oslo,Stromsgodset
+12,2027-06-19,,Kristiansund,Molde
+12,2027-06-19,,Rosenborg,Bodo/Glimt
+12,2027-06-19,,Sandefjord,Brann
+12,2027-06-19,,Tromso,Sarpsborg 08
+12,2027-06-19,,Valerenga,HamKam
+13,2027-06-23,,Bodo/Glimt,Haugesund
+13,2027-06-23,,Brann,Tromso
+13,2027-06-23,,HamKam,Sandefjord
+13,2027-06-23,,Lillestrom,Rosenborg
+13,2027-06-23,,Molde,Fredrikstad
+13,2027-06-23,,Sarpsborg 08,KFUM Oslo
+13,2027-06-23,,Stromsgodset,Kristiansund
+13,2027-06-23,,Viking,Valerenga

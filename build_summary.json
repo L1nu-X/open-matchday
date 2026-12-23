@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-22T05:57:34Z",
+  "generated_utc": "2026-12-23T05:10:45Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -334,7 +334,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 112,
-      "fixtures": 122,
+      "fixtures": 111,
       "errors": [],
       "latest": "2026-12-19"
     },
@@ -459,28 +459,22 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 132,
-      "fixtures": 174,
+      "results": 134,
+      "fixtures": 172,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     },
     {
       "league": "Eredivisie",
-      "folder": "data/NED_1_eredivisie",
-      "dropped_fd": 0,
-      "dropped_dup_fixtures": 0,
-      "dropped_reversed_dupes": 0,
-      "dropped_stale_postponed": 0,
-      "dropped_rearranged_fixtures": 0,
-      "corners": 0,
-      "results": 151,
-      "fixtures": 155,
+      "folder": "NED_1_eredivisie",
+      "results": 0,
+      "fixtures": 0,
       "errors": [
-        "fotmob corners: HTTP Error 403: Forbidden"
+        "NED_1_eredivisie: conflicting repeat home/away fixtures — [(('psv', 'adodenhaag'), [('2027-01-23', 'fixturedl', 20), ('2027-02-10', 'espn', 23)]), (('az', 'fcutrecht'), [('2027-01-24', 'fixturedl', 20), ('2027-02-07', 'espn', 22)]), (('necnijmegen', 'spartarotterdam'), [('2027-02-09', 'espn', 23), ('2027-02-20', 'fixturedl', 23)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
       ],
-      "latest": "2026-12-20"
+      "latest": ""
     },
     {
       "league": "Belgian Pro League",
@@ -581,10 +575,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 0,
+      "results": 0,
+      "fixtures": 112,
       "errors": [],
-      "latest": "2026-12-06"
+      "latest": ""
     },
     {
       "league": "Eliteserien",
@@ -595,10 +589,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 0,
+      "results": 0,
+      "fixtures": 109,
       "errors": [],
-      "latest": "2026-12-21"
+      "latest": ""
     },
     {
       "league": "Liga I",
@@ -721,10 +715,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 105,
-      "fixtures": 81,
+      "results": 106,
+      "fixtures": 80,
       "errors": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-22"
     },
     {
       "league": "Cymru North",
