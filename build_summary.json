@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-23T05:10:45Z",
+  "generated_utc": "2026-12-24T05:15:50Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -288,27 +288,27 @@
     },
     {
       "league": "EFL League One",
-      "folder": "ENG_3_league-one",
-      "results": 0,
-      "fixtures": 0,
-      "errors": [
-        "ENG_3_league-one: conflicting repeat home/away fixtures — [(('mkdons', 'stockportcounty'), [('2027-01-09', 'fixturedl', 24), ('2027-03-02', 'espn', 30)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
-      ],
-      "latest": ""
-    },
-    {
-      "league": "EFL League Two",
-      "folder": "data/ENG_4_league-two",
+      "folder": "data/ENG_3_league-one",
       "dropped_fd": 0,
       "dropped_dup_fixtures": 0,
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 238,
-      "fixtures": 314,
+      "results": 232,
+      "fixtures": 320,
       "errors": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-22"
+    },
+    {
+      "league": "EFL League Two",
+      "folder": "ENG_4_league-two",
+      "results": 0,
+      "fixtures": 0,
+      "errors": [
+        "ENG_4_league-two: conflicting repeat home/away fixtures — [(('rotherhamunited', 'portvale'), [('2027-01-09', 'fixturedl', 24), ('2027-03-02', 'espn', 30)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
+      ],
+      "latest": ""
     },
     {
       "league": "National League",
@@ -389,10 +389,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 94,
-      "fixtures": 86,
+      "results": 96,
+      "fixtures": 84,
       "errors": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-23"
     },
     {
       "league": "Scottish League One",
@@ -403,10 +403,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 95,
-      "fixtures": 85,
+      "results": 97,
+      "fixtures": 83,
       "errors": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-23"
     },
     {
       "league": "Scottish League Two",
@@ -417,10 +417,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 89,
-      "fixtures": 91,
+      "results": 91,
+      "fixtures": 89,
       "errors": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-23"
     },
     {
       "league": "2. Bundesliga",
@@ -468,13 +468,19 @@
     },
     {
       "league": "Eredivisie",
-      "folder": "NED_1_eredivisie",
-      "results": 0,
-      "fixtures": 0,
+      "folder": "data/NED_1_eredivisie",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_rearranged_fixtures": 0,
+      "corners": 0,
+      "results": 151,
+      "fixtures": 155,
       "errors": [
-        "NED_1_eredivisie: conflicting repeat home/away fixtures — [(('psv', 'adodenhaag'), [('2027-01-23', 'fixturedl', 20), ('2027-02-10', 'espn', 23)]), (('az', 'fcutrecht'), [('2027-01-24', 'fixturedl', 20), ('2027-02-07', 'espn', 22)]), (('necnijmegen', 'spartarotterdam'), [('2027-02-09', 'espn', 23), ('2027-02-20', 'fixturedl', 23)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
+        "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": ""
+      "latest": "2026-12-20"
     },
     {
       "league": "Belgian Pro League",
@@ -517,12 +523,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 104,
-      "fixtures": 78,
+      "results": 105,
+      "fixtures": 77,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-20"
+      "latest": "2026-12-23"
     },
     {
       "league": "Swiss Super League",
@@ -758,7 +764,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 88,
-      "fixtures": 90,
+      "fixtures": 92,
       "errors": [],
       "latest": "2026-12-20"
     },

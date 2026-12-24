@@ -52,7 +52,6 @@ gw,date,time,home,away
 12,2027-01-12,,Walton & Hersham,Dover
 27,2027-01-16,,AFC Totton,Dover
 27,2027-01-16,,Braintree,Dorking
-27,2027-01-16,,Ebbsfleet,Tonbridge
 27,2027-01-16,,Farnborough,Walton & Hersham
 27,2027-01-16,,Folkestone,Salisbury
 27,2027-01-16,,Hemel Hempstead,Slough
@@ -97,6 +96,7 @@ gw,date,time,home,away
 30,2027-01-30,,Torquay,Braintree
 30,2027-01-30,,Weston-super-Mare,Tonbridge
 20,2027-02-02,,Dover,Hemel Hempstead
+27,2027-02-02,,Ebbsfleet,Tonbridge
 16,2027-02-02,,Salisbury,Dorking
 27,2027-02-02,,Truro,Maidstone
 31,2027-02-06,,AFC Totton,Horsham FC

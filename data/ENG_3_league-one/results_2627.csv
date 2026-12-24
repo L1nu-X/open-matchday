@@ -215,6 +215,19 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 19,2026-12-12,15:00,Notts County,Plymouth Argyle,1,0,H,0,0,D,21,9,7,3,17,18,9,5,,,,,2,3,0,0,,fixturedl
 19,2026-12-12,15:00,Oxford United,Blackpool,3,1,H,1,0,H,23,8,9,1,14,13,5,3,,,,,1,2,0,0,,fixturedl
 19,2026-12-12,15:00,Peterborough United,Barnsley,0,0,D,0,0,D,13,16,2,2,10,15,10,4,,,,,3,3,0,0,,fixturedl
-9,2026-12-15,20:45,Barnsley,MK Dons,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
-8,2026-12-15,20:45,Doncaster Rovers,Oxford United,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
-9,2026-12-15,20:45,Peterborough United,Notts County,1,4,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+9,2026-12-15,19:45,Barnsley,MK Dons,1,1,D,1,1,D,19,9,2,2,9,8,7,6,,,,,2,2,0,0,,fixturedl
+8,2026-12-15,19:45,Doncaster Rovers,Oxford United,1,0,H,0,0,D,16,16,4,5,12,14,5,6,,,,,4,5,0,0,,fixturedl
+9,2026-12-15,19:45,Peterborough United,Notts County,1,4,A,0,2,A,5,16,3,7,10,10,3,6,,,,,1,2,0,0,,fixturedl
+20,2026-12-18,19:45,Cambridge United,Stevenage,1,0,H,0,0,D,8,12,2,1,10,7,3,5,,,,,0,2,0,0,,fixturedl
+20,2026-12-19,12:30,Barnsley,Huddersfield Town,3,4,A,2,1,H,16,18,6,6,12,14,7,5,,,,,5,3,1,0,,fixturedl
+20,2026-12-19,12:30,Sheffield Wednesday,Luton Town,1,1,D,1,1,D,12,17,2,4,19,9,4,9,,,,,4,0,0,0,,fixturedl
+20,2026-12-19,15:00,AFC Wimbledon,Oxford United,0,1,A,0,1,A,17,19,3,4,10,6,6,13,,,,,4,0,0,0,,fixturedl
+20,2026-12-19,15:00,Blackpool,Burton Albion,0,1,A,0,0,D,11,6,3,1,17,15,7,2,,,,,2,1,0,0,,fixturedl
+20,2026-12-19,15:00,Bromley,Bradford City,0,1,A,0,1,A,11,7,2,2,8,18,6,2,,,,,0,2,0,0,,fixturedl
+20,2026-12-19,15:00,Leyton Orient,Notts County,0,1,A,0,1,A,7,11,1,5,11,17,6,3,,,,,1,5,0,0,,fixturedl
+20,2026-12-19,15:00,Plymouth Argyle,Mansfield Town,2,2,D,1,2,A,20,9,6,5,19,14,5,4,,,,,3,1,0,0,,fixturedl
+20,2026-12-19,15:00,Reading,Leicester City,2,1,H,1,1,D,18,12,6,4,11,10,3,4,,,,,2,0,0,0,,fixturedl
+20,2026-12-19,15:00,Stockport County,MK Dons,2,0,H,0,0,D,15,5,4,2,3,9,4,3,,,,,0,2,0,1,,fixturedl
+20,2026-12-19,15:00,Wigan Athletic,Peterborough United,1,1,D,0,1,A,13,16,7,3,6,12,4,2,,,,,1,4,0,0,,fixturedl
+20,2026-12-19,15:00,Wycombe Wanderers,Doncaster Rovers,0,1,A,0,0,D,17,7,5,2,16,9,12,5,,,,,3,2,1,1,,fixturedl
+8,2026-12-22,20:45,Mansfield Town,Leyton Orient,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl

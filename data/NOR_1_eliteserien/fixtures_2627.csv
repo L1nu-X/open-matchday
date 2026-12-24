@@ -76,30 +76,30 @@ gw,date,time,home,away
 9,2027-05-23,,Kristiansund,Valerenga
 9,2027-05-23,,Sandefjord,Tromso
 9,2027-05-23,,Sarpsborg 08,Lillestrom
-10,2027-05-29,,Brann,HamKam
-10,2027-05-29,,Fredrikstad,Kristiansund
-10,2027-05-29,,Haugesund,Stromsgodset
-10,2027-05-29,,Lillestrom,Bodo/Glimt
-10,2027-05-29,,Rosenborg,Sandefjord
-10,2027-05-29,,Tromso,KFUM Oslo
-10,2027-05-29,,Valerenga,Sarpsborg 08
-10,2027-05-29,,Viking,Molde
-11,2027-06-05,,Bodo/Glimt,Brann
-11,2027-06-05,,HamKam,Viking
+10,2027-05-30,,Brann,HamKam
+10,2027-05-30,,Fredrikstad,Kristiansund
+10,2027-05-30,,Haugesund,Stromsgodset
+10,2027-05-30,,Lillestrom,Bodo/Glimt
+10,2027-05-30,,Rosenborg,Sandefjord
+10,2027-05-30,,Tromso,KFUM Oslo
+10,2027-05-30,,Valerenga,Sarpsborg 08
+10,2027-05-30,,Viking,Molde
 11,2027-06-05,,KFUM Oslo,Kristiansund
-11,2027-06-05,,Lillestrom,Tromso
-11,2027-06-05,,Molde,Valerenga
-11,2027-06-05,,Sandefjord,Haugesund
-11,2027-06-05,,Sarpsborg 08,Rosenborg
 11,2027-06-05,,Stromsgodset,Fredrikstad
-12,2027-06-19,,Fredrikstad,Viking
-12,2027-06-19,,Haugesund,Lillestrom
-12,2027-06-19,,KFUM Oslo,Stromsgodset
-12,2027-06-19,,Kristiansund,Molde
-12,2027-06-19,,Rosenborg,Bodo/Glimt
-12,2027-06-19,,Sandefjord,Brann
-12,2027-06-19,,Tromso,Sarpsborg 08
-12,2027-06-19,,Valerenga,HamKam
+11,2027-06-06,,Bodo/Glimt,Brann
+11,2027-06-06,,HamKam,Viking
+11,2027-06-06,,Lillestrom,Tromso
+11,2027-06-06,,Molde,Valerenga
+11,2027-06-06,,Sandefjord,Haugesund
+11,2027-06-06,,Sarpsborg 08,Rosenborg
+12,2027-06-20,,Fredrikstad,Viking
+12,2027-06-20,,Haugesund,Lillestrom
+12,2027-06-20,,KFUM Oslo,Stromsgodset
+12,2027-06-20,,Kristiansund,Molde
+12,2027-06-20,,Rosenborg,Bodo/Glimt
+12,2027-06-20,,Sandefjord,Brann
+12,2027-06-20,,Tromso,Sarpsborg 08
+12,2027-06-20,,Valerenga,HamKam
 13,2027-06-23,,Bodo/Glimt,Haugesund
 13,2027-06-23,,Brann,Tromso
 13,2027-06-23,,HamKam,Sandefjord
