@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-24T05:15:50Z",
+  "generated_utc": "2026-12-25T05:03:25Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -362,7 +362,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 102,
-      "fixtures": 119,
+      "fixtures": 120,
       "errors": [],
       "latest": "2026-12-19"
     },

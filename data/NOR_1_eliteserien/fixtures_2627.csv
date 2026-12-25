@@ -31,6 +31,7 @@ gw,date,time,home,away
 4,2027-04-11,,Stromsgodset,Brann
 4,2027-04-11,,Tromso,Rosenborg
 4,2027-04-11,,Viking,Lillestrom
+16,2027-04-14,,Lillestrom,Kristiansund
 5,2027-04-16,,Valerenga,Sandefjord
 5,2027-04-17,,Fredrikstad,Tromso
 5,2027-04-17,,Rosenborg,Viking
@@ -47,7 +48,6 @@ gw,date,time,home,away
 6,2027-04-25,,Sarpsborg 08,Kristiansund
 6,2027-04-25,,Stromsgodset,Bodo/Glimt
 6,2027-04-25,,Tromso,Valerenga
-16,2027-04-28,,Lillestrom,Kristiansund
 16,2027-04-28,,Viking,Fredrikstad
 7,2027-05-01,,Brann,Sarpsborg 08
 7,2027-05-01,,Valerenga,Lillestrom
