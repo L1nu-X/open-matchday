@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-08-22,,Aberystwyth,Llantwit Major,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Caerphilly,Ynyshir Albions,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Cardiff Draconians,Llanelli,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Carmarthen Town,Treowen,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-28,,Aberystwyth,Pontardawe,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-28,,Baglan Dragons,Caerau Ely,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-28,,Llanelli,Carmarthen Town,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +101,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-18,,Pure Swansea,Caerau Ely,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-18,,Trethomas Bluebirds,Treowen,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-19,,Pontardawe,Aberystwyth,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-26,,Afan Lido,Baglan Dragons,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-26,,Caerau Ely,Cardiff Draconians,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-26,,Carmarthen Town,Pontardawe,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-26,,Llanelli,Pure Swansea,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-26,,Ynyshir Albions,Newport City,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway

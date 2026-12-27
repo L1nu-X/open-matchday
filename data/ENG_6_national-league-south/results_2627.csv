@@ -1,15 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-13,2026-10-24,,Chelmsford,Tonbridge,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Dag & Red,Chesham,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Ebbsfleet,Maidenhead,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Farnham,Braintree,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Folkestone,Farnborough,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Hampton & Richmond,Truro,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Hemel Hempstead,AFC Totton,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Horsham FC,Walton & Hersham,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Salisbury,Dover,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Slough,Dorking,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Torquay,Maidstone,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-27,,AFC Totton,Torquay,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-27,,Billericay,Hampton & Richmond,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-27,,Braintree,Dag & Red,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -120,3 +109,14 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 22,2026-12-19,,Slough,Dover,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 22,2026-12-19,,Torquay,Tonbridge,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 22,2026-12-19,,Truro,Chelmsford,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Chelmsford,Braintree,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Dorking,Horsham FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Ebbsfleet,Dag & Red,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Farnborough,Farnham,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Folkestone,Dover,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Hemel Hempstead,Chesham,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Maidstone,Billericay,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Salisbury,Weston-super-Mare,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Slough,Maidenhead,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Tonbridge,AFC Totton,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-26,,Walton & Hersham,Hampton & Richmond,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,15 +1,4 @@
 gw,date,time,home,away
-25,2026-12-26,,Avro,Curzon Ashton
-25,2026-12-26,,Emley,Cleethorpes
-25,2026-12-26,,FC United,Bury
-25,2026-12-26,,Gainsborough,Guiseley
-25,2026-12-26,,Hyde,Ashton Utd
-25,2026-12-26,,Ilkeston,Alfreton
-25,2026-12-26,,Lancaster,Bamber Bridge
-25,2026-12-26,,Leek,Quorn
-25,2026-12-26,,Stockton,Workington
-25,2026-12-26,,Warrington Rylands,Warrington
-25,2026-12-26,,Whitby,Redcar Athletic
 19,2026-12-29,,Leek,Alfreton
 26,2027-01-02,,Alfreton,Whitby
 26,2027-01-02,,Ashton Utd,Curzon Ashton
@@ -119,3 +108,14 @@ gw,date,time,home,away
 34,2027-02-27,,Redcar Athletic,Ilkeston
 34,2027-02-27,,Warrington Rylands,Cleethorpes
 34,2027-02-27,,Workington,Quorn
+35,2027-03-06,,Avro,Ilkeston
+35,2027-03-06,,Cleethorpes,Bury
+35,2027-03-06,,Curzon Ashton,Whitby
+35,2027-03-06,,Emley,Stockton
+35,2027-03-06,,Guiseley,Warrington Rylands
+35,2027-03-06,,Hyde,Gainsborough
+35,2027-03-06,,Leek,Lancaster
+35,2027-03-06,,Quorn,FC United
+35,2027-03-06,,Redcar Athletic,Ashton Utd
+35,2027-03-06,,Warrington,Alfreton
+35,2027-03-06,,Workington,Bamber Bridge
