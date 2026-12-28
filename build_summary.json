@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-27T06:32:59Z",
+  "generated_utc": "2026-12-28T05:11:54Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -11,12 +11,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 167,
-      "fixtures": 213,
+      "results": 170,
+      "fixtures": 210,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "La Liga",
@@ -302,13 +302,17 @@
     },
     {
       "league": "EFL League Two",
-      "folder": "ENG_4_league-two",
-      "results": 0,
-      "fixtures": 0,
-      "errors": [
-        "ENG_4_league-two: conflicting repeat home/away fixtures — [(('rotherhamunited', 'portvale'), [('2027-01-09', 'fixturedl', 24), ('2027-03-02', 'espn', 30)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
-      ],
-      "latest": ""
+      "folder": "data/ENG_4_league-two",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_rearranged_fixtures": 0,
+      "corners": 0,
+      "results": 250,
+      "fixtures": 302,
+      "errors": [],
+      "latest": "2026-12-26"
     },
     {
       "league": "National League",
@@ -375,10 +379,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 115,
-      "fixtures": 82,
+      "results": 116,
+      "fixtures": 81,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "Scottish Championship",
@@ -459,12 +463,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 134,
-      "fixtures": 172,
+      "results": 135,
+      "fixtures": 171,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-22"
+      "latest": "2026-12-27"
     },
     {
       "league": "Eredivisie",
@@ -491,12 +495,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 140,
-      "fixtures": 166,
+      "results": 144,
+      "fixtures": 162,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "Süper Lig",
@@ -749,10 +753,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 107,
-      "fixtures": 100,
+      "results": 108,
+      "fixtures": 99,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "HNL",
@@ -889,10 +893,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 181,
-      "fixtures": 199,
+      "results": 190,
+      "fixtures": 190,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "Ligue 2",
@@ -1043,10 +1047,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 47,
-      "fixtures": 109,
+      "results": 49,
+      "fixtures": 107,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-27"
     },
     {
       "league": "Chinese Super League",

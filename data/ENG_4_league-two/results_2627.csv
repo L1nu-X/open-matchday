@@ -237,3 +237,15 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 20,2026-12-19,15:00,Walsall,Shrewsbury Town,1,2,A,0,0,D,18,9,4,5,8,18,5,7,,,,,2,4,0,0,,fixturedl
 20,2026-12-19,15:00,York City,Crawley Town,4,1,H,2,0,H,22,8,11,3,7,10,4,2,,,,,1,2,0,0,,fixturedl
 20,2026-12-20,13:00,Colchester United,Fleetwood Town,0,1,A,0,0,D,7,13,2,2,13,17,2,7,,,,,1,3,0,0,,fixturedl
+21,2026-12-26,16:00,Barnet,Colchester United,2,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Bristol Rovers,Walsall,1,2,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Cheltenham Town,Port Vale,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Chesterfield,Northampton Town,3,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Crawley Town,Gillingham,2,2,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Exeter City,Newport County,0,2,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Fleetwood Town,Crewe Alexandra,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Oldham Athletic,York City,5,1,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Rotherham United,Rochdale,2,3,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Salford City,Grimsby Town,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Shrewsbury Town,Swindon Town,0,1,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-26,16:00,Tranmere Rovers,Accrington Stanley,3,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
