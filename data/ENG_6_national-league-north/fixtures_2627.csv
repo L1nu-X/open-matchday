@@ -1,15 +1,4 @@
 gw,date,time,home,away
-24,2026-12-28,,AFC Telford,Macclesfield
-24,2026-12-28,,Bedford,King’s Lynn
-24,2026-12-28,,Buxton,Radcliffe
-24,2026-12-28,,Hednesford,Chorley
-24,2026-12-28,,Merthyr Town,Brackley Town
-24,2026-12-28,,Morecambe,Marine
-24,2026-12-28,,Oxford City,Hereford
-24,2026-12-28,,Scarborough,Worksop
-24,2026-12-28,,Southport,Chester
-24,2026-12-28,,Spalding United,Harborough
-24,2026-12-28,,Spennymoor,Hebburn Town
 24,2026-12-29,,South Shields,Darlington
 25,2027-01-02,,AFC Telford,Marine
 25,2027-01-02,,Bedford,Brackley Town
@@ -122,3 +111,15 @@ gw,date,time,home,away
 33,2027-02-16,,Merthyr Town,Oxford City
 33,2027-02-16,,Scarborough,Hebburn Town
 33,2027-02-16,,South Shields,Spennymoor
+34,2027-02-20,,Bedford,Scarborough
+34,2027-02-20,,Buxton,Chorley
+34,2027-02-20,,Chester,South Shields
+34,2027-02-20,,Hebburn Town,AFC Telford
+34,2027-02-20,,Hereford,Macclesfield
+34,2027-02-20,,Morecambe,Merthyr Town
+34,2027-02-20,,Oxford City,Marine
+34,2027-02-20,,Radcliffe,Brackley Town
+34,2027-02-20,,Southport,King’s Lynn
+34,2027-02-20,,Spalding United,Hednesford
+34,2027-02-20,,Spennymoor,Darlington
+34,2027-02-20,,Worksop,Harborough

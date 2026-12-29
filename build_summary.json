@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-28T05:11:54Z",
+  "generated_utc": "2026-12-29T06:16:47Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -323,10 +323,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 278,
-      "fixtures": 274,
+      "results": 287,
+      "fixtures": 265,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-28"
     },
     {
       "league": "National League North",
@@ -337,10 +337,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 114,
-      "fixtures": 123,
+      "results": 105,
+      "fixtures": 124,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-28"
     },
     {
       "league": "National League South",
@@ -351,10 +351,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 121,
-      "fixtures": 113,
+      "results": 108,
+      "fixtures": 112,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-28"
     },
     {
       "league": "Northern Premier League",
@@ -463,12 +463,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 135,
-      "fixtures": 171,
+      "results": 138,
+      "fixtures": 168,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-27"
+      "latest": "2026-12-28"
     },
     {
       "league": "Eredivisie",
@@ -1047,10 +1047,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 49,
-      "fixtures": 107,
+      "results": 50,
+      "fixtures": 106,
       "errors": [],
-      "latest": "2026-12-27"
+      "latest": "2026-12-28"
     },
     {
       "league": "Chinese Super League",

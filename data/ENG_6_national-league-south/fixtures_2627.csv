@@ -1,16 +1,4 @@
 gw,date,time,home,away
-24,2026-12-28,,AFC Totton,Farnborough
-24,2026-12-28,,Billericay,Chelmsford
-24,2026-12-28,,Braintree,Folkestone
-24,2026-12-28,,Chesham,Slough
-24,2026-12-28,,Dag & Red,Maidstone
-24,2026-12-28,,Dover,Ebbsfleet
-24,2026-12-28,,Farnham,Dorking
-24,2026-12-28,,Hampton & Richmond,Hemel Hempstead
-24,2026-12-28,,Horsham FC,Tonbridge
-24,2026-12-28,,Maidenhead,Walton & Hersham
-24,2026-12-28,,Torquay,Salisbury
-24,2026-12-28,,Weston-super-Mare,Truro
 25,2027-01-02,,AFC Totton,Truro
 25,2027-01-02,,Billericay,Folkestone
 25,2027-01-02,,Braintree,Ebbsfleet
@@ -38,7 +26,6 @@ gw,date,time,home,away
 20,2027-01-12,,Chesham,Salisbury
 16,2027-01-12,,Folkestone,Truro
 12,2027-01-12,,Walton & Hersham,Dover
-27,2027-01-16,,AFC Totton,Dover
 27,2027-01-16,,Braintree,Dorking
 27,2027-01-16,,Farnborough,Walton & Hersham
 27,2027-01-16,,Folkestone,Salisbury
@@ -112,3 +99,15 @@ gw,date,time,home,away
 32,2027-02-13,,Slough,Maidstone
 32,2027-02-13,,Torquay,Walton & Hersham
 32,2027-02-13,,Weston-super-Mare,Dorking
+33,2027-02-15,,Chelmsford,Dover
+33,2027-02-16,,Dag & Red,Braintree
+33,2027-02-16,,Ebbsfleet,Maidstone
+33,2027-02-16,,Farnham,Chesham
+33,2027-02-16,,Folkestone,Tonbridge
+33,2027-02-16,,Hampton & Richmond,Billericay
+33,2027-02-16,,Hemel Hempstead,Dorking
+33,2027-02-16,,Horsham FC,Maidenhead
+33,2027-02-16,,Salisbury,Walton & Hersham
+33,2027-02-16,,Slough,Truro
+33,2027-02-16,,Torquay,AFC Totton
+33,2027-02-16,,Weston-super-Mare,Farnborough
