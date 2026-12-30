@@ -275,3 +275,15 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 23,2026-12-26,15:00,Stoke City,Wrexham,1,2,A,0,2,A,21,10,6,4,6,6,7,1,,,,,1,1,0,0,,fixturedl
 23,2026-12-26,15:00,West Ham United,Norwich City,1,1,D,1,1,D,23,12,5,1,8,12,8,3,,,,,1,4,0,0,,fixturedl
 23,2026-12-26,15:00,Wolverhampton Wanderers,Swansea City,2,2,D,1,0,H,13,12,4,4,14,15,4,4,,,,,2,3,0,0,,fixturedl
+24,2026-12-29,19:00,Wrexham,Blackburn Rovers,0,1,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Bristol City,Stoke City,0,3,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Burnley,Lincoln City,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Derby County,Sheffield United,2,2,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Middlesbrough,Bolton Wanderers,3,2,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Millwall,Portsmouth,4,2,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Norwich City,Charlton Athletic,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Swansea City,Queens Park Rangers,2,2,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,Watford,Wolverhampton Wanderers,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,20:45,West Bromwich Albion,Preston North End,0,6,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,21:00,Birmingham City,Cardiff City,3,4,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+24,2026-12-29,21:15,Southampton,West Ham United,0,3,A,,,,,,,,,,,,,,,,,,,,,fixturedl
