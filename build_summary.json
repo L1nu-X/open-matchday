@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-30T05:21:32Z",
+  "generated_utc": "2026-12-31T05:25:15Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -11,12 +11,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 173,
-      "fixtures": 207,
+      "results": 180,
+      "fixtures": 200,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-29"
+      "latest": "2026-12-30"
     },
     {
       "league": "La Liga",
@@ -379,10 +379,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 116,
-      "fixtures": 81,
+      "results": 122,
+      "fixtures": 75,
       "errors": [],
-      "latest": "2026-12-27"
+      "latest": "2026-12-30"
     },
     {
       "league": "Scottish Championship",
@@ -463,12 +463,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 140,
-      "fixtures": 166,
+      "results": 141,
+      "fixtures": 165,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-29"
+      "latest": "2026-12-30"
     },
     {
       "league": "Eredivisie",
@@ -1047,10 +1047,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 51,
-      "fixtures": 105,
+      "results": 52,
+      "fixtures": 104,
       "errors": [],
-      "latest": "2026-12-29"
+      "latest": "2026-12-30"
     },
     {
       "league": "Chinese Super League",
