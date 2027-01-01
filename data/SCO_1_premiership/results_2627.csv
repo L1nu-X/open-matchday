@@ -115,9 +115,9 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 20,2026-12-26,15:00,St. Johnstone,Aberdeen,2,3,A,2,1,H,11,14,3,7,12,11,6,5,,,,,2,0,0,0,,fixturedl
 20,2026-12-26,17:45,Kilmarnock,Rangers,1,4,A,0,2,A,13,24,3,7,15,3,7,13,,,,,2,0,0,0,,fixturedl
 20,2026-12-27,12:00,Heart of Midlothian,Hibernian,1,0,H,0,0,D,17,10,6,2,19,14,5,6,,,,,4,4,0,0,,fixturedl
-21,2026-12-30,20:45,Aberdeen,Motherwell,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
-21,2026-12-30,20:45,Dundee United,Celtic,1,2,A,,,,,,,,,,,,,,,,,,,,,fixturedl
-21,2026-12-30,20:45,Hibernian,St. Mirren,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
-21,2026-12-30,20:45,Kilmarnock,Falkirk,2,1,H,,,,,,,,,,,,,,,,,,,,,fixturedl
-21,2026-12-30,20:45,Rangers,Dundee,3,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
-21,2026-12-30,20:45,St. Johnstone,Heart of Midlothian,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
+21,2026-12-30,19:45,Aberdeen,Motherwell,1,1,D,1,1,D,14,12,4,2,11,9,7,4,,,,,1,1,0,1,,fixturedl
+21,2026-12-30,19:45,Dundee United,Celtic,1,2,A,1,1,D,12,24,7,7,7,8,5,7,,,,,1,2,0,0,,fixturedl
+21,2026-12-30,19:45,Hibernian,St. Mirren,1,0,H,1,0,H,7,22,1,7,11,13,3,9,,,,,0,2,0,0,,fixturedl
+21,2026-12-30,19:45,Kilmarnock,Falkirk,2,1,H,2,0,H,10,10,5,4,7,8,4,4,,,,,4,1,0,0,,fixturedl
+21,2026-12-30,19:45,Rangers,Dundee,3,0,H,2,0,H,23,1,5,0,9,10,13,1,,,,,2,2,0,1,,fixturedl
+21,2026-12-30,19:45,St. Johnstone,Heart of Midlothian,0,0,D,0,0,D,10,14,5,5,8,15,2,7,,,,,2,1,0,0,,fixturedl

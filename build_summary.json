@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-31T05:25:15Z",
+  "generated_utc": "2027-01-01T05:48:53Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -211,10 +211,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 134,
-      "fixtures": 4,
+      "results": 135,
+      "fixtures": 3,
       "errors": [],
-      "latest": "2026-12-17"
+      "latest": "2026-12-31"
     },
     {
       "league": "Scottish Cup",
@@ -288,31 +288,23 @@
     },
     {
       "league": "EFL League One",
-      "folder": "data/ENG_3_league-one",
-      "dropped_fd": 0,
-      "dropped_dup_fixtures": 0,
-      "dropped_reversed_dupes": 0,
-      "dropped_stale_postponed": 0,
-      "dropped_rearranged_fixtures": 0,
-      "corners": 0,
-      "results": 256,
-      "fixtures": 296,
-      "errors": [],
-      "latest": "2026-12-29"
+      "folder": "ENG_3_league-one",
+      "results": 0,
+      "fixtures": 0,
+      "errors": [
+        "ENG_3_league-one: conflicting repeat home/away fixtures — [(('bradfordcity', 'bromley'), [('2027-01-09', 'fixturedl', 24), ('2027-02-02', 'espn', 26)]), (('mansfieldtown', 'plymouthargyle'), [('2027-01-09', 'fixturedl', 24), ('2027-03-02', 'espn', 30)]), (('burtonalbion', 'blackpool'), [('2027-01-09', 'fixturedl', 24), ('2027-02-02', 'espn', 26)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
+      ],
+      "latest": ""
     },
     {
       "league": "EFL League Two",
-      "folder": "data/ENG_4_league-two",
-      "dropped_fd": 0,
-      "dropped_dup_fixtures": 0,
-      "dropped_reversed_dupes": 0,
-      "dropped_stale_postponed": 0,
-      "dropped_rearranged_fixtures": 0,
-      "corners": 0,
-      "results": 262,
-      "fixtures": 290,
-      "errors": [],
-      "latest": "2026-12-29"
+      "folder": "ENG_4_league-two",
+      "results": 0,
+      "fixtures": 0,
+      "errors": [
+        "ENG_4_league-two: conflicting repeat home/away fixtures — [(('salfordcity', 'crewealexandra'), [('2027-01-09', 'fixturedl', 24), ('2027-02-16', 'espn', 28)])]. Verify the correct kickoff and original GW before adding a KNOWN_REARRANGEMENTS_2627 entry. No CSV overwritten."
+      ],
+      "latest": ""
     },
     {
       "league": "National League",
@@ -352,7 +344,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 108,
-      "fixtures": 112,
+      "fixtures": 114,
       "errors": [],
       "latest": "2026-12-28"
     },
@@ -366,7 +358,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 108,
-      "fixtures": 119,
+      "fixtures": 120,
       "errors": [],
       "latest": "2026-12-29"
     },
@@ -725,10 +717,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 73,
+      "results": 115,
+      "fixtures": 69,
       "errors": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-31"
     },
     {
       "league": "Cymru North",
@@ -740,7 +732,7 @@
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
       "results": 111,
-      "fixtures": 92,
+      "fixtures": 93,
       "errors": [],
       "latest": "2026-12-26"
     },
@@ -1047,10 +1039,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 52,
-      "fixtures": 104,
+      "results": 53,
+      "fixtures": 103,
       "errors": [],
-      "latest": "2026-12-30"
+      "latest": "2026-12-31"
     },
     {
       "league": "Chinese Super League",

@@ -38,6 +38,7 @@ gw,date,time,home,away
 28,2027-01-16,,Redcar Athletic,Quorn
 28,2027-01-16,,Warrington Rylands,Bury
 19,2027-01-19,,Curzon Ashton,Quorn
+25,2027-01-19,,Lancaster,Bamber Bridge
 20,2027-01-19,,Warrington,Guiseley
 19,2027-01-20,,Avro,Emley
 29,2027-01-23,,Alfreton,Bamber Bridge
@@ -51,7 +52,6 @@ gw,date,time,home,away
 29,2027-01-23,,Stockton,Warrington Rylands
 29,2027-01-23,,Warrington,FC United
 29,2027-01-23,,Whitby,Hyde
-21,2027-01-26,,Guiseley,Whitby
 30,2027-01-30,,Ashton Utd,Avro
 30,2027-01-30,,Bamber Bridge,Stockton
 30,2027-01-30,,Bury,Quorn
@@ -74,6 +74,7 @@ gw,date,time,home,away
 31,2027-02-06,,Stockton,Hyde
 31,2027-02-06,,Warrington,Ashton Utd
 31,2027-02-06,,Whitby,FC United
+21,2027-02-09,,Guiseley,Whitby
 32,2027-02-13,,Ashton Utd,Quorn
 32,2027-02-13,,Bamber Bridge,Emley
 32,2027-02-13,,Bury,Stockton
