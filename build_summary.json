@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2027-01-01T08:05:20Z",
+  "generated_utc": "2027-01-02T05:14:10Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -11,12 +11,12 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 180,
-      "fixtures": 200,
+      "results": 181,
+      "fixtures": 199,
       "errors": [
         "fotmob corners: HTTP Error 403: Forbidden"
       ],
-      "latest": "2026-12-30"
+      "latest": "2027-01-01"
     },
     {
       "league": "La Liga",
@@ -281,10 +281,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 288,
-      "fixtures": 264,
+      "results": 300,
+      "fixtures": 252,
       "errors": [],
-      "latest": "2026-12-29"
+      "latest": "2027-01-01"
     },
     {
       "league": "EFL League One",
@@ -717,10 +717,10 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 115,
-      "fixtures": 69,
+      "results": 111,
+      "fixtures": 65,
       "errors": [],
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     },
     {
       "league": "Cymru North",
@@ -892,17 +892,13 @@
     },
     {
       "league": "Ligue 2",
-      "folder": "data/FRA_2_ligue-2",
-      "dropped_fd": 0,
-      "dropped_dup_fixtures": 0,
-      "dropped_reversed_dupes": 0,
-      "dropped_stale_postponed": 0,
-      "dropped_rearranged_fixtures": 0,
-      "corners": 0,
-      "results": 135,
-      "fixtures": 171,
-      "errors": [],
-      "latest": "2026-12-14"
+      "folder": "FRA_2_ligue-2",
+      "results": 0,
+      "fixtures": 0,
+      "errors": [
+        "FRA_2_ligue-2: expected 306 unique matches but got 307. Build aborted before replacing the existing CSV files."
+      ],
+      "latest": ""
     },
     {
       "league": "Eerste Divisie",
@@ -1039,8 +1035,8 @@
       "dropped_stale_postponed": 0,
       "dropped_rearranged_fixtures": 0,
       "corners": 0,
-      "results": 54,
-      "fixtures": 102,
+      "results": 55,
+      "fixtures": 101,
       "errors": [],
       "latest": "2027-01-01"
     },
